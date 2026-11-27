@@ -37,12 +37,6 @@ I'm driven by a restless curiosity to learn about the world—from **AI and mach
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit-2310&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 </p>
 
-## 🏆 GitHub Trophies
-
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=harshit-2310&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
-</p>
-
 ## ✍️ A little reminder
 
 > Always learning, always exploring.
