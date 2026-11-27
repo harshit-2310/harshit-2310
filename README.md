@@ -1,27 +1,52 @@
+<div align="center">
+
 # Hi, I'm Harshit 👋
 
-I'm enthusiastic, endlessly curious, and always eager to learn. I love exploring ideas across **AI and machine learning, physics, pure mathematics, and quantum computing**—and turning what I learn into projects.
+*Enthusiastic, endlessly curious, and always learning.*
 
-## Interests
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshit-sharma-231008-tif/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshit231008@gmail.com)
 
-- 🤖 Artificial intelligence and machine learning
-- ⚛️ Physics and quantum computing
-- ∞ Pure mathematics
+</div>
 
-## Tools I'm exploring
+## 🌠 About Me
 
-- Python
-- Qiskit
+I'm driven by a restless curiosity to learn about the world—from **AI and machine learning** to **physics, pure mathematics, and quantum computing**.
 
-## Projects
+🚧 Cool projects coming soon...
 
-I'm building my portfolio here. Check out my repositories for experiments and new projects as I share them.
+## 💻 Tech Stack
 
-## Connect
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge)
+![AI%20%2F%20ML](https://img.shields.io/badge/AI%20%2F%20ML-1F6FEB?style=for-the-badge)
+![Physics](https://img.shields.io/badge/Physics-6E40C9?style=for-the-badge)
+![Mathematics](https://img.shields.io/badge/Pure%20Mathematics-238636?style=for-the-badge)
 
-- ✉️ [Email me](mailto:harshit231008@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/harshit-sharma-231008-tif/)
+## 📊 GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=harshit-2310&show_icons=true&theme=github_dark&hide_border=true" alt="Harshit's GitHub stats" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=harshit-2310&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit-2310&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=harshit-2310&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+</p>
+
+## ✍️ A little reminder
+
+> Always learning, always exploring.
 
 ---
 
-*Always learning, always exploring.*
+<div align="center">Made with curiosity by Harshit</div>
