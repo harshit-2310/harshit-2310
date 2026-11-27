@@ -1,21 +1,27 @@
 # Hi, I'm Harshit 👋
 
-Welcome to my GitHub! I use this space to share projects, experiments, and things I'm learning.
+I'm enthusiastic, endlessly curious, and always eager to learn. I love exploring ideas across **AI and machine learning, physics, pure mathematics, and quantum computing**—and turning what I learn into projects.
 
-## About me
+## Interests
 
-- 🌱 Currently learning: *add your current focus*
-- 🛠️ Interested in: *add the topics you care about*
-- 🤝 Open to: *add the kinds of projects or collaboration you’re looking for*
+- 🤖 Artificial intelligence and machine learning
+- ⚛️ Physics and quantum computing
+- ∞ Pure mathematics
+
+## Tools I'm exploring
+
+- Python
+- Qiskit
 
 ## Projects
 
-Have a look through my repositories for projects and experiments. I’ll be adding highlights here as I build them.
+I'm building my portfolio here. Check out my repositories for experiments and new projects as I share them.
 
-## Find me
+## Connect
 
-- GitHub: [@harshit-2310](https://github.com/harshit-2310)
+- ✉️ [Email me](mailto:harshit231008@gmail.com)
+- 💼 LinkedIn: *link coming soon*
 
 ---
 
-*This profile is a work in progress. More about me and my work coming soon.*
+*Always learning, always exploring.*
