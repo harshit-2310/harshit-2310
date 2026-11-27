@@ -20,7 +20,7 @@ I'm building my portfolio here. Check out my repositories for experiments and ne
 ## Connect
 
 - ✉️ [Email me](mailto:harshit231008@gmail.com)
-- 💼 LinkedIn: *link coming soon*
+- 💼 [LinkedIn](https://www.linkedin.com/in/harshit-sharma-231008-tif/)
 
 ---
 
