@@ -24,6 +24,10 @@ I'm driven by a restless curiosity to learn about the world—from **AI and mach
 ![Physics](https://img.shields.io/badge/Physics-6E40C9?style=for-the-badge)
 ![Mathematics](https://img.shields.io/badge/Pure%20Mathematics-238636?style=for-the-badge)
 
+## 🏅 Codeforces Stats
+
+[![Codeforces stats for harsh_2310](https://codeforces-readme-stats.vercel.app/api/card?username=harsh_2310&theme=dark)](https://codeforces.com/profile/harsh_2310)
+
 ## 📊 GitHub Stats
 
 <p>
