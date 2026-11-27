@@ -26,7 +26,7 @@ I'm driven by a restless curiosity to learn about the world—from **AI and mach
 
 ## 🏅 Codeforces Stats
 
-[![Codeforces stats for harsh_2310](https://codeforces-readme-stats.vercel.app/api/card?username=harsh_2310&theme=dark)](https://codeforces.com/profile/harsh_2310)
+[![Codeforces stats for harsh_2310](https://codeforces-stats-vlx.vercel.app/api/card?username=harsh_2310&theme=dark)](https://codeforces.com/profile/harsh_2310)
 
 ## 📊 GitHub Stats
 
